@@ -1,12 +1,6 @@
-# Codespell configuration is within pyproject.toml
----
 name: Codespell
 
-on:
-  push:
-    branches: [ master ]
-  pull_request:
-    branches: [ master ]
+on: push
 
 permissions:
   contents: read
@@ -14,7 +8,7 @@ permissions:
 jobs:
   codespell:
     name: Check for spelling errors
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - name: Checkout
